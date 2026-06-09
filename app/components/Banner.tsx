@@ -3,6 +3,15 @@
 import Image from "next/image";
 import { useState, useEffect } from "react";
 
+// "a" vs "an" by spoken sound: vowel-letter starts, or acronyms whose first
+// letter is pronounced with a leading vowel sound (F, H, L, M, N, R, S, X).
+function indefiniteArticle(word: string): string {
+  const startsVowelSound =
+    /^[aeiou]/i.test(word) ||
+    (/^[A-Z]{2,}/.test(word) && "FHLMNRSX".includes(word[0]));
+  return startsVowelSound ? "an" : "a";
+}
+
 export default function Banner(): React.JSX.Element {
   const texts = ["AI Researcher", "ML Engineer", "Software Engineer"];
   const [currentTextIndex, setCurrentTextIndex] = useState(0);
@@ -97,7 +106,7 @@ export default function Banner(): React.JSX.Element {
         </div>
         <div className="space-y-3 pt-15 text-center lg:text-left">
           <p className="text-5xl text-white font-bold">
-            I&apos;m a {displayedText}
+            I&apos;m {indefiniteArticle(texts[currentTextIndex])} {displayedText}
             <span className="animate-pulse">|</span>
           </p>
           <p className="text-lg lg:text-xl text-white/90 tracking-wide flex flex-wrap items-center justify-center lg:justify-start gap-2">
