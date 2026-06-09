@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 
 export default function Banner(): React.JSX.Element {
-  const texts = ["Software Engineer", "UI/UX Designer", "React Native Developer"];
+  const texts = ["AI Researcher", "ML Engineer", "Software Engineer"];
   const [currentTextIndex, setCurrentTextIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -50,84 +50,47 @@ export default function Banner(): React.JSX.Element {
     >
       <div className="container mx-auto max-w-6xl">
         <div className="flex flex-col lg:flex-row items-center ">
-          {/* Left side - Text content */}
-          {/* Right side - Character image */}
-          <div className="flex justify-center lg:justify-end relative w-full lg:w-auto">
+          {/* Right side - Profile photo */}
+          <div className="flex justify-center lg:justify-end relative w-full lg:w-auto order-1 lg:order-2">
             <div className="relative top-10">
-              {/* Mobile: Hello text positioned on top of image */}
-              <div className="lg:hidden  -top-150 z-10">
-                <div className="relative inline-block ">
-                  <Image
-                    src="/assets/arrow.png"
-                    alt="Arrow pointer"
-                    width={80}
-                    height={80}
-                    className="absolute top-5 rotate-z-280"
-                    style={{ width: "auto", height: "auto" }}
-                  />
-                  <div className="relative">
-                    <p className="text-white text-lg whitespace-nowrap">
-                      Hello! I Am{" "}
-                      <span className="text-purple-400">Ibrahim Memon</span>
-                    </p>
-                  </div>
-                  <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-8 border-l-transparent border-r-8 border-r-transparent border-t-8 border-t-white/10"></div>
-                </div>
-              </div>
+              {/* Glow behind photo */}
+              <div className="absolute -inset-6 bg-gradient-to-tr from-emerald-600 via-emerald-500 to-teal-400 rounded-full blur-3xl opacity-30"></div>
               <Image
-                src="/assets/me.png"
-                alt="Ibrahim Memon - Software Engineer and Designer"
-                width={300}
-                height={300}
-                className=" max-w-md absolute"
-                style={{ width: "auto", height: "auto" }}
-                priority
-              />
-              <Image
-                src="/assets/me-glow.png"
-                alt="Ibrahim Memon - Software Engineer and Designer"
-                width={300}
-                height={300}
-                className="max-w-md "
-                style={{ width: "auto", height: "auto" }}
+                src="/assets/eric.png"
+                alt="Eric Zhou - AI Researcher and Engineer"
+                width={340}
+                height={340}
+                className="relative rounded-3xl border border-emerald-500/30 shadow-2xl shadow-emerald-900/50 w-[260px] h-[260px] lg:w-[340px] lg:h-[340px] object-cover"
                 priority
               />
             </div>
           </div>
-          <div className="flex-1 space-y-6 text-center lg:text-left">
-            {/* Desktop: Hello text in original position */}
-            <div className="hidden lg:inline-block relative">
-              <Image
-                src="/assets/arrow.png"
-                alt="Arrow pointer"
-                width={100}
-                height={100}
-                className="absolute "
-                style={{ left: "-100px", top: "-50px", width: "auto", height: "auto" }}
-              />
+          <div className="flex-1 space-y-6 text-center lg:text-left order-2 lg:order-1">
+            {/* Greeting */}
+            <div className="inline-block relative">
               <div style={{ bottom: 40, position: "relative" }}>
                 <p className="text-white text-lg">
                   Hello! I Am{" "}
-                  <span className="text-purple-400">Ibrahim Memon</span>
+                  <span className="text-emerald-400">Eric Zhou</span>
                 </p>
               </div>
-              <div className="absolute -bottom-2 left-8 w-0 h-0 border-l-8 border-l-transparent border-r-8 border-r-transparent border-t-8 border-t-white/10"></div>
+              <div className="absolute -bottom-2 left-8 w-0 h-0 border-l-8 border-l-transparent border-r-8 border-r-transparent border-t-8 border-t-white/10 hidden lg:block"></div>
             </div>
             <div className="">
-              <p className="text-2xl"> A Designer who </p>
+              <p className="text-2xl"> A researcher who </p>
               <h1 className="text-5xl tracking-tight lg:text-7xl font-semibold text-white leading-tight">
-                Judges a book
-                <br /> by its{" "}
+                Teaches machines
+                <br /> to{" "}
                 <span className="relative inline-block">
                   <Image src="/assets/circle.png" alt="Circle" width={200} height={200} className="absolute mt-2" />
-                  <span className="bg-gradient-to-r from-violet-600 via-violet-400 to-violet-600 bg-clip-text text-transparent">
-                    cover
+                  <span className="bg-gradient-to-r from-emerald-600 via-emerald-300 to-emerald-600 bg-clip-text text-transparent">
+                    understand
                   </span>
                 </span>
-                ...
+                {" "}us...
               </h1>
               <p className="text-md text-white/80">
-                Because if the cover does not impress you what else can?
+                From speech to stories to reinforcement learning.
               </p>
             </div>
           </div>
@@ -138,16 +101,15 @@ export default function Banner(): React.JSX.Element {
             <span className="animate-pulse">|</span>
           </p>
           <p className="text-lg lg:text-xl text-white/90 tracking-wide flex flex-wrap items-center justify-center lg:justify-start gap-2">
-            <span>Currently, I&apos;m a Software Engineer at</span>
-            <span className="flex items-center gap-2">
-              <Image src="/assets/webhr.webp" alt="WebHR" width={20} height={20} className="w-5 h-5" style={{ width: "auto", height: "auto" }} />
-              <span className="text-blue-400 font-semibold">WebHR,</span>
-            </span>
+            <span>Currently, I&apos;m an AI Engineer Intern at</span>
+            <span className="text-emerald-400 font-semibold">New York Life</span>
           </p>
           <p className="text-lg text-white/80 max-w-2xl mt-15 mx-auto lg:mx-0">
-            A self-taught UI/UX designer, functioning in the industry for 3+
-            years now. I make meaningful and delightful digital products that
-            create an equilibrium between user needs and business goals.
+            I&apos;m an M.S. Computer Science student at Columbia University
+            (B.S. from Georgia Tech) and a graduate AI researcher. I build
+            retrieval-augmented and agentic systems, and study how language and
+            speech models can be made more reliable &mdash; with past stints at
+            Core42, Carnegie Mellon, and WW.
           </p>
         </div>
       </div>

@@ -1,53 +1,39 @@
-# Personal Developer Portfolio 🚀
+# Eric Zhou — Portfolio 🚀
 
-[![Site preview](/public/assets/thumbnail.png)](https://figma-portfolio-ten.vercel.app/)
+Personal developer portfolio for **Eric Zhou** — AI Engineer and ML researcher.
+Built with [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/),
+and [Tailwind CSS](https://tailwindcss.com), statically generated for performance and SEO.
 
-Welcome to my developer portfolio! This project showcases my skills, projects, and experience as a Software Engineer and UI/UX Designer. Built with [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/), and [Tailwind CSS](https://tailwindcss.com). It not only provides a visually appealing representation of my work but also ensures optimal performance. View the [live site](https://figma-portfolio-ten.vercel.app/).
+## Sections
 
-# Features 🎉
+- **Hero** — intro, current role (AI Engineer Intern at New York Life), and background.
+- **Work Experience** — New York Life, Core42, and WW.
+- **Skills** — languages and frameworks/tools, shown as logo tiles.
+- **Research & Publications** — OpenEnded (Columbia), Interactive Fiction Text Games
+  (Georgia Tech), and Influence Functions for Offline RL (Carnegie Mellon).
+- **Contact** — email and LinkedIn.
 
-The whole [portfolio](https://figma-portfolio-ten.vercel.app/) is a React-based single page app built with Next.js in TypeScript, using only statically generated pages.
-
-- **Modern Design**: Beautiful, dark-themed UI designed in Figma with purple gradient accents
-- **Animated Typing Effect**: Dynamic text animation in the hero section that cycles through roles
-- **Responsive Layout**: Fully responsive design that works seamlessly on all devices
-- **Performance Optimized**: Built with Next.js 16 for optimal performance and SEO
-- **Project Showcase**: Featured projects section with detailed descriptions and links
-- **Smooth Animations**: Engaging user experience with smooth transitions and effects
-- **Analytics Integration**: Vercel Analytics for tracking website performance
-
-# Fonts ✍🏻
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load [Poppins](https://fonts.google.com/specimen/Poppins), a custom Google Font with multiple weights (300-900).
-
-# Project images 🖼️
-
-All project images live under `public/projects` and are referenced in the `Projects.tsx` component. The assets folder contains all icons, images, and other media files used throughout the portfolio.
-
-# ✨ Development
+## Development
 
 ```bash
-git clone git@github.com:ibrahimmemonn/Figma_Portfolio.git
-
-cd Figma_Portfolio/
-
-npm i
-
+npm install
 npm run dev
 ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Then open [http://localhost:3000](http://localhost:3000). Edit files under `app/` and the
+page auto-updates.
 
-# 🚚 Deployment
+## Asset notes
 
-Every branch or Pull Request is automatically deployed by [Vercel](https://vercel.com/) with their GitHub integration, where the `main` branch is automatically aliased to [figma-portfolio-ten.vercel.app](https://figma-portfolio-ten.vercel.app/). A link to a preview deployment will appear under each Pull Request.
+- `public/assets/eric.png` — hero photo.
+- `public/skills/` — language and tool logos (Devicon / Simple Icons).
+- `public/projects/` — research figures (Columbia and Georgia Tech figures provided;
+  the Carnegie Mellon figure is an original schematic).
 
-# 🏛 Licenses
+## Deployment
 
-© Copyright 2025 Ibrahim Memon
-
-Don't care if you fork & play with it, but you're not allowed to publish anything from it as a whole without my written permission. Also please be aware, the combination of typography, colors & layout makes up my brand identity. So please don't just clone everything, but rather do a remix!
+Deployable on [Vercel](https://vercel.com/) (Next.js zero-config).
 
 ---
 
-⭐ If you found this project helpful or interesting, please consider giving it a star!
+Built on a Next.js portfolio template, fully customized for Eric Zhou.

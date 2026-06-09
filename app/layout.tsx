@@ -12,34 +12,36 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-  description: "A self-taught UI/UX designer and Software Engineer at WebHR. Creating meaningful and delightful digital products that balance user needs and business goals. 3+ years of industry experience.",
+  metadataBase: new URL("https://ericzhou.dev"),
+  title: "Eric Zhou - AI Engineer & ML Researcher",
+  description: "AI Engineer Intern at New York Life and graduate AI researcher at Columbia University. Building retrieval-augmented and agentic systems, and researching language and speech models.",
   keywords: [
-    "Ibrahim Memon",
+    "Eric Zhou",
+    "AI Engineer",
+    "Machine Learning",
+    "ML Researcher",
     "Software Engineer",
-    "UI/UX Designer",
-    "Frontend Developer",
-    "React Developer",
-    "Next.js Developer",
-    "Web Designer",
-    "WebHR Engineer",
+    "Columbia University",
+    "Georgia Tech",
+    "NLP",
+    "Reinforcement Learning",
     "Portfolio",
   ],
-  authors: [{ name: "Ibrahim Memon" }],
-  creator: "Ibrahim Memon",
-  publisher: "Ibrahim Memon",
+  authors: [{ name: "Eric Zhou" }],
+  creator: "Eric Zhou",
+  publisher: "Eric Zhou",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://ibiimemon.com",
-    title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-    description: "A self-taught UI/UX designer and Software Engineer at WebHR. Creating meaningful and delightful digital products.",
-    siteName: "Ibrahim Memon Portfolio",
+    url: "https://ericzhou.dev",
+    title: "Eric Zhou - AI Engineer & ML Researcher",
+    description: "AI Engineer Intern at New York Life and graduate AI researcher at Columbia University.",
+    siteName: "Eric Zhou Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-    description: "A self-taught UI/UX designer and Software Engineer at WebHR.",
+    title: "Eric Zhou - AI Engineer & ML Researcher",
+    description: "AI Engineer Intern at New York Life and graduate AI researcher at Columbia.",
   },
   robots: {
     index: true,
@@ -67,9 +69,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="canonical" href="https://ibiimemon.com" />
-      </head>
       <body
         className={`${poppins.variable} font-sans antialiased`}
       >
